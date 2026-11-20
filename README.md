@@ -115,9 +115,7 @@ Bağımlılık yönü: **dış katmanlar → iç katmanlar**. Domain hiçbir üs
 ## Proje yapısı
 
 ```text
-210601029_SimelYüksel_FinalProje/
 ├── README.md
-├── bil-3204_-yazilim-mimari-ve-tasarimi-final-projesi.pdf
 └── smart_campus/
     ├── main.py
     ├── application/
@@ -149,7 +147,7 @@ Bağımlılık yönü: **dış katmanlar → iç katmanlar**. Domain hiçbir üs
 
 ```bash
 # Projeyi klonlayın veya klasöre gidin
-cd "/Users/simelyuksel/Desktop/210601029_SimelYüksel_FinalProje"
+cd smart-campus-announcement-system
 
 # Sanal ortam (önerilir)
 python3 -m venv .venv
